@@ -1,0 +1,19 @@
+node_modules/
+dist/
+__pycache__/
+.venv/
+runs/
+test-results/
+.env*
+*.key
+*.zip
+# Real screenshots, downloaded data and test pictures are never uploaded
+private/
+training/data/
+web/samples/
+web/public/tesseract/
+docs/*.html
+
+# The PDFs and the scripts that build them stay on the laptop
+*.pdf
+docs/*.py

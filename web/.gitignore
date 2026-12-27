@@ -1,0 +1,8 @@
+node_modules
+dist
+public/tesseract
+samples/out
+test-results
+samples/testset
+samples/fresh
+samples/unseen*
